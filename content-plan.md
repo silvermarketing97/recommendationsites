@@ -12,7 +12,7 @@ The daily writer takes the first unchecked topic. Edit, reorder or add topics fr
 - [x] How to make money online as a beginner with no money → make-money-online-beginner-no-money
 - [x] Swagbucks tips and tricks to earn more points every day → swagbucks-tips-and-tricks
 - [x] Best paid survey sites in Canada → best-paid-survey-sites-canada
-- [ ] Dog walking side hustle: how to start and what to charge
+- [x] Dog walking side hustle: how to start and what to charge → dog-walking-side-hustle
 - [ ] Swagbucks cashback: how to earn on shopping you already do
 - [ ] Swagbucks vs Survey Junkie: which pays better?
 - [ ] Paid surveys in Australia: what to expect
