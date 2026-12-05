@@ -15,7 +15,7 @@ The daily writer takes the first unchecked topic. Edit, reorder or add topics fr
 - [x] Dog walking side hustle: how to start and what to charge → dog-walking-side-hustle
 - [x] Swagbucks cashback: how to earn on shopping you already do → swagbucks-cashback
 - [x] Swagbucks vs Survey Junkie: which pays better? → swagbucks-vs-survey-junkie
-- [ ] Paid surveys in Australia: what to expect
+- [x] Paid surveys in Australia: what to expect → paid-surveys-australia
 - [ ] Freelancing for beginners: how to land your first client
 - [ ] How to redeem Swagbucks for PayPal cash
 - [ ] How to spot fake survey sites and online money scams
