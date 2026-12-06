@@ -16,7 +16,7 @@ The daily writer takes the first unchecked topic. Edit, reorder or add topics fr
 - [x] Swagbucks cashback: how to earn on shopping you already do → swagbucks-cashback
 - [x] Swagbucks vs Survey Junkie: which pays better? → swagbucks-vs-survey-junkie
 - [x] Paid surveys in Australia: what to expect → paid-surveys-australia
-- [ ] Freelancing for beginners: how to land your first client
+- [x] Freelancing for beginners: how to land your first client → freelancing-for-beginners-first-client
 - [ ] How to redeem Swagbucks for PayPal cash
 - [ ] How to spot fake survey sites and online money scams
 - [ ] Swagbucks in Canada: complete guide
