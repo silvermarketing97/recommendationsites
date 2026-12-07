@@ -56,7 +56,7 @@ bodyClass: is-post
 
   {% if image %}
   <figure class="post__hero wrap">
-    <img src="{{ image | imgSize(1400) }}" alt="{{ imageAlt or title }}" width="1400" height="788" fetchpriority="high">
+    <img src="{{ image | imgSize(1400) }}" alt="{{ imageAlt or title }}" width="1400" height="788" fetchpriority="high" onerror="this.onerror=null;this.src='/assets/img/covers/{{ category }}.svg'">
     {% if imageCredit %}<figcaption>Photo: {% if imageCreditUrl %}<a href="{{ imageCreditUrl }}?utm_source=recommendationsites&utm_medium=referral" target="_blank" rel="noopener">{{ imageCredit }}</a>{% else %}{{ imageCredit }}{% endif %} on Unsplash</figcaption>{% endif %}
   </figure>
   {% endif %}

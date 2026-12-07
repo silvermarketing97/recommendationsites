@@ -16,6 +16,10 @@ faq:
     a: "No. The FTC warns that honest employers never ask you to pay to get a job, and that paid starter kits, training and certifications sold with job offers are a common scam. Free help pages, YouTube tutorials and library resources cover the basics."
   - q: "Are free money-making sites safe?"
     a: "Established platforms such as Swagbucks, Prolific, UserTesting, Upwork and Vinted are legitimate, but stay careful: use a separate email, never share bank login details, and avoid any offer that involves depositing a check and sending money back or reshipping packages."
+image: https://images.unsplash.com/photo-1758874573188-5d7380fa647a
+imageAlt: "Young man taking notes in a notebook while working on a laptop at home"
+imageCredit: "Vitaly Gariev"
+imageCreditUrl: https://unsplash.com/@silverkblack
 ---
 Yes, you can make money online as a beginner with no money, as long as you start with methods that cost nothing to join and accept that the first dollars come slowly. The trick is to stack a few free options in the right order: quick wins first, then skills that pay more over time.
 

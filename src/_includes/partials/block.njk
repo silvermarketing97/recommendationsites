@@ -45,7 +45,8 @@
         {% if loop.first %}
         <article class="card card--big">
           <a class="card__img" href="{{ post.url }}" tabindex="-1" aria-hidden="true">
-            {% if post.data.image %}<img src="{{ post.data.image | imgSize(1000) }}" alt="" width="1000" height="625" decoding="async">{% endif %}
+            {%- set fb = "/assets/img/covers/" + post.data.category + ".svg" -%}
+            <img src="{{ (post.data.image | imgSize(1000)) if post.data.image else fb }}" alt="" width="1000" height="625" decoding="async" onerror="this.onerror=null;this.src='{{ fb }}'">
             <span class="chip chip--{{ post.data.category }}">{{ post.data.category | categoryName(categories) }}</span>
           </a>
           <div class="card__body">

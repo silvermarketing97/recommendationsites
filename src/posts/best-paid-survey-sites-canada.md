@@ -16,6 +16,10 @@ faq:
     a: "It depends on your situation and how much you earn. If you earn regularly or in larger amounts, keep a record and check with the Canada Revenue Agency or a tax professional."
   - q: "Are paid survey sites in Canada legit?"
     a: "The sites in this guide are established research panels or rewards platforms that pay their members. A legit survey site never charges you to join, never asks for your banking password and never promises a full-time income. Be wary of any site that does."
+image: https://images.unsplash.com/photo-1569025743873-ea3a9ade89f9
+imageAlt: "Person using a smartphone and a laptop at a desk in Toronto, Canada"
+imageCredit: "Jason Briscoe"
+imageCreditUrl: https://unsplash.com/@jsnbrsc
 ---
 The best paid survey sites in Canada are a mix of global rewards platforms like Swagbucks and Survey Junkie and Canadian research panels like Angus Reid Forum, Maru Voice Canada and LEO by Leger. None of them will replace a paycheque, but joining a few of them can turn spare minutes into gift cards or PayPal cash. Below, we compare six legit options, what they really pay and who each one suits.
 

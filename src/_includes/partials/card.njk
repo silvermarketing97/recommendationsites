@@ -1,6 +1,7 @@
 <article class="card">
   <a class="card__img" href="{{ post.url }}" tabindex="-1" aria-hidden="true">
-    {% if post.data.image %}<img src="{{ post.data.image | imgSize(640) }}" alt="" loading="lazy" decoding="async" width="640" height="400">{% endif %}
+    {%- set fb = "/assets/img/covers/" + post.data.category + ".svg" -%}
+    <img src="{{ (post.data.image | imgSize(640)) if post.data.image else fb }}" alt="" loading="lazy" decoding="async" width="640" height="400" onerror="this.onerror=null;this.src='{{ fb }}'">
     <span class="chip chip--{{ post.data.category }}">{{ post.data.category | categoryName(categories) }}</span>
   </a>
   <div class="card__body">

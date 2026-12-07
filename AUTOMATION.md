@@ -44,9 +44,11 @@ Follow it exactly. The site owner can edit this file to change the rules.
 
 ## Media rules (images + video in every article)
 
-- **Cover image (required):** a free Unsplash photo. Find one with WebFetch on
-  `https://unsplash.com/napi/search/photos?query=<words>&per_page=10`, use only results where `premium` is false, and set
-  `image` (the `images.unsplash.com/photo-...` URL without query string), `imageAlt`, `imageCredit` (photographer name) and `imageCreditUrl` (`https://unsplash.com/@username`). Never reuse a cover already used by another post.
+- **Cover image (REQUIRED — never publish without `image`):** a free Unsplash photo (Unsplash License, NOT Unsplash+). How to find one:
+  1. Try WebFetch on `https://unsplash.com/napi/search/photos?query=<words>&per_page=10` (use only results with `premium: false` and `plus: false`).
+  2. If that fails (it often does), use WebSearch with `allowed_domains: ["unsplash.com"]` (e.g. "unsplash photo woman laptop home"), pick a result whose page says "Free to use under the Unsplash License", then WebFetch that photo page and take the `images.unsplash.com/photo-XXXXXXXXXXXXX-XXXXXXXXXXXX` ID from its og:image (drop the query string).
+  Set `image` (the bare `https://images.unsplash.com/photo-...` URL), `imageAlt`, `imageCredit` (photographer name) and `imageCreditUrl` (`https://unsplash.com/@username`). Never reuse a cover already used by another post (check with `grep -h "^image:" src/posts/*.md`).
+  If after several tries no photo can be verified, still publish but say so in the final message so the owner can add one from /admin.
 - **One more photo in the body:** `{% photo "URL", "alt text", "Photographer", "https://unsplash.com/@username" %}`.
 - **Original graphic (when useful):** existing infographics live in `src/assets/img/graphics/`. You may create a new simple SVG infographic in the same style (dark green #0b1f1a / #0f3a2e, brand green #0f9d6b, gold #ffc23d, Arial) and insert it with `{% graphic "file.svg", "alt text" %}`.
 - **Video (required when a good one exists):** find a relevant YouTube video, then verify it exists and matches the topic with WebFetch on

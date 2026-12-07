@@ -16,6 +16,10 @@ faq:
     a: "Many are. Established panels such as Swagbucks, Survey Junkie, Octopus Group, Pureprofile and Ipsos i-Say pay real rewards. Scam surveys usually ask for an upfront fee, your bank login, your tax file number or your Medicare number, or promise a prize you never entered for."
   - q: "Why do I keep getting screened out of Australian surveys?"
     a: "Every survey targets a specific group, so screen-outs are normal everywhere. Australia is a smaller market than the US, which means fewer surveys per member. Completing your profile, answering honestly and opening invitations quickly all help."
+image: https://images.unsplash.com/photo-1711525515144-2bee3b742c49
+imageAlt: "The Sydney Opera House on a sunny day in Sydney, Australia"
+imageCredit: "Peter Jedidiah Banton"
+imageCreditUrl: https://unsplash.com/@pjedidiah
 ---
 Paid surveys in Australia can earn you gift cards, PayPal cash or bank transfers, but for most people the result is a few dollars a month, not a second income. Expect fewer surveys than Americans get, frequent screen-outs and minimum cash-outs of $5 to $20. Here's what to realistically expect, which sites pay Aussies and how to stay safe.
 
