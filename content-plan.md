@@ -18,7 +18,7 @@ The daily writer takes the first unchecked topic. Edit, reorder or add topics fr
 - [x] Paid surveys in Australia: what to expect → paid-surveys-australia
 - [x] Freelancing for beginners: how to land your first client → freelancing-for-beginners-first-client
 - [x] How to redeem Swagbucks for PayPal cash → redeem-swagbucks-for-paypal
-- [ ] How to spot fake survey sites and online money scams
+- [x] How to spot fake survey sites and online money scams → how-to-spot-fake-survey-sites
 - [ ] Swagbucks in Canada: complete guide
 - [ ] How to make money selling clothes online
 - [ ] Swagbucks Magic Receipts explained
