@@ -3,6 +3,8 @@ Options -Indexes
 DirectoryIndex index.html index.php
 AddType image/svg+xml .svg .svgz
 AddType image/webp .webp
+AddType image/x-icon .ico
+AddType application/manifest+json .webmanifest
 ErrorDocument 404 /404.html
 
 # Hide deploy state and private files
@@ -37,6 +39,8 @@ ExpiresByType text/css "access plus 1 month"
 ExpiresByType application/javascript "access plus 1 month"
 ExpiresByType image/svg+xml "access plus 6 months"
 ExpiresByType image/png "access plus 6 months"
+ExpiresByType image/x-icon "access plus 7 days"
+ExpiresByType image/vnd.microsoft.icon "access plus 7 days"
 ExpiresByType image/jpeg "access plus 6 months"
 ExpiresByType image/webp "access plus 6 months"
 </IfModule>

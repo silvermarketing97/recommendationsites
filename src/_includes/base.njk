@@ -20,7 +20,11 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b1f1a">
 {% if site.googleSiteVerification %}<meta name="google-site-verification" content="{{ site.googleSiteVerification }}">{% endif %}
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,7 +38,7 @@
 <script type="application/ld+json">{{ {
   "@context": "https://schema.org",
   "@graph": [
-    {"@type": "Organization", "@id": site.url + "/#org", "name": site.name, "url": site.url, "logo": site.url + "/assets/img/logo.svg"},
+    {"@type": "Organization", "@id": site.url + "/#org", "name": site.name, "url": site.url, "logo": site.url + "/android-chrome-512x512.png"},
     {"@type": "WebSite", "@id": site.url + "/#website", "name": site.name, "url": site.url, "publisher": {"@id": site.url + "/#org"}, "inLanguage": "en"}
   ]
 } | jsonify | safe }}</script>

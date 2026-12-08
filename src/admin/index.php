@@ -12,7 +12,7 @@ $session = ['backendName' => 'github', 'token' => $cfg['github_token']];
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>Admin · Recommendation Sites</title>
-  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <script>
     // Signed in with username/password: open the editor directly (no GitHub prompt).
     try { localStorage.setItem('rs_notrack', '1'); } catch (e) {}

@@ -195,7 +195,7 @@ function rs_render_login($error, $notConfigured) {
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Admin login · Recommendation Sites</title>
-<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <style>
 *{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(700px 400px at 90% 0%,rgba(22,181,124,.35),transparent 60%),linear-gradient(150deg,#0f3a2e,#0b1f1a);padding:20px}
 .box{width:100%;max-width:400px;background:#fff;border-radius:22px;padding:34px 30px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}

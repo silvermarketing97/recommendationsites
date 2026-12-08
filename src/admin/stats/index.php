@@ -10,7 +10,7 @@ header('X-Robots-Tag: noindex, nofollow');
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Estadísticas · Recommendation Sites</title>
-<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <style>
 :root{--ink:#0b1f1a;--ink2:#123129;--green:#0f9d6b;--green2:#0b7f56;--mint:#d9f5e9;--gold:#ffc23d;--line:#e3ebe7;--muted:#5d6f69;--bg:#f4f8f6;--red:#d4482a}
 *{box-sizing:border-box}
