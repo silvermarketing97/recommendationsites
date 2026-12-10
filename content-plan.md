@@ -20,7 +20,7 @@ The daily writer takes the first unchecked topic. Edit, reorder or add topics fr
 - [x] How to redeem Swagbucks for PayPal cash → redeem-swagbucks-for-paypal
 - [x] How to spot fake survey sites and online money scams → how-to-spot-fake-survey-sites
 - [x] Swagbucks in Canada: complete guide → swagbucks-canada
-- [ ] How to make money selling clothes online
+- [x] How to make money selling clothes online → make-money-selling-clothes-online
 - [ ] Swagbucks Magic Receipts explained
 - [ ] Paid surveys in Ireland: is it worth it?
 - [ ] House cleaning side hustle: how to start
