@@ -21,7 +21,7 @@ The daily writer takes the first unchecked topic. Edit, reorder or add topics fr
 - [x] How to spot fake survey sites and online money scams → how-to-spot-fake-survey-sites
 - [x] Swagbucks in Canada: complete guide → swagbucks-canada
 - [x] How to make money selling clothes online → make-money-selling-clothes-online
-- [ ] Swagbucks Magic Receipts explained
+- [x] Swagbucks Magic Receipts explained → swagbucks-magic-receipts
 - [ ] Paid surveys in Ireland: is it worth it?
 - [ ] House cleaning side hustle: how to start
 - [ ] Swagbucks app vs website: where you earn more
