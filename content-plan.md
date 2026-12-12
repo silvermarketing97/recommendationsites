@@ -22,7 +22,7 @@ The daily writer takes the first unchecked topic. Edit, reorder or add topics fr
 - [x] Swagbucks in Canada: complete guide → swagbucks-canada
 - [x] How to make money selling clothes online → make-money-selling-clothes-online
 - [x] Swagbucks Magic Receipts explained → swagbucks-magic-receipts
-- [ ] Paid surveys in Ireland: is it worth it?
+- [x] Paid surveys in Ireland: is it worth it? → paid-surveys-ireland
 - [ ] House cleaning side hustle: how to start
 - [ ] Swagbucks app vs website: where you earn more
 - [ ] How much can you really make from online surveys per month?
