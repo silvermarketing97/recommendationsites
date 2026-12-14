@@ -75,6 +75,10 @@ main{max-width:1320px;margin:0 auto;padding:20px}
 .cat{display:inline-block;font-size:10px;font-weight:700;padding:2px 7px;border-radius:999px;background:#eef1f6;color:#4a5a77;margin-left:6px;vertical-align:1px;text-transform:uppercase;letter-spacing:.03em}
 .cat.ai{background:#efe7ff;color:#5b2fc0}.cat.search{background:#e6efff;color:#1f4fb5}.cat.seo{background:#fff1c9;color:#8a5a00}.cat.social{background:#e9f8f1;color:#0b7f56}.cat.script{background:#ffe9e2;color:#b1401b}
 .row.botrow .fill{background:#e8edf6}
+.gsc-search{width:100%;max-width:340px;border:1px solid var(--line);border-radius:10px;padding:9px 12px;font:inherit;margin-bottom:10px}
+.pos{display:inline-block;min-width:40px;text-align:center;padding:2px 8px;border-radius:999px;font-weight:700;font-size:12px}
+.pos.p1{background:#d9f5e9;color:#0b7f56}.pos.p2{background:#fff1c9;color:#8a5a00}.pos.p3{background:#eef1f6;color:#4a5a77}
+.setup ol{margin:8px 0 0;padding-left:20px;line-height:1.7}.setup code{background:var(--bg);padding:2px 6px;border-radius:6px;font-size:12px;word-break:break-all}
 .src{display:inline-flex;align-items:center;gap:6px;font-weight:600}
 .src i{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:6px;font-style:normal;font-size:12px;font-weight:800;color:#fff;flex:0 0 auto}
 .tbl{width:100%;border-collapse:collapse;font-size:13px}
@@ -127,6 +131,9 @@ main{max-width:1320px;margin:0 auto;padding:20px}
       <p class="note">Google y la mayoría de buscadores no envían la palabra buscada; para ver eso usa Google Search Console.</p></div>
   </div>
   <div class="card"><h2>Últimas llegadas <small>cada visita nueva, con su origen</small></h2><div class="tblwrap" id="arrivals"></div></div>
+
+  <h2 class="section-title">🔎 Palabras clave de Google <small>lo que la gente buscó en Google antes de llegar a tu sitio (Search Console)</small></h2>
+  <div id="gsc"><div class="card"><div class="empty">Cargando datos de Google…</div></div></div>
 
   <div class="grid2" style="margin-bottom:18px">
     <div class="card"><h2>Páginas más vistas <small>visitas · tiempo prom.</small></h2><div id="pages"></div></div>
@@ -289,6 +296,58 @@ function realtime(rt) {
   list('livePages', (rt.pages || []).map((p) => ({ name: p.name, views: p.visitors, visitors: p.visitors })), { a: 'Ahora', b: '', bval: () => '' });
 }
 
+
+async function loadGsc() {
+  const box = $('gsc');
+  const qs = new URLSearchParams({ range, gsc: 1 }); if (range === 'custom') { qs.set('from', from); qs.set('to', to); }
+  let d;
+  try { const r = await fetch('api.php?' + qs, { cache: 'no-store' }); d = await r.json(); }
+  catch (e) { box.innerHTML = '<div class="card"><div class="empty">No se pudo consultar Search Console.</div></div>'; return; }
+  if (d.status === 'not_configured') {
+    box.innerHTML = `<div class="card setup"><h2>Conecta Google Search Console para ver las palabras clave</h2>
+      <p class="note" style="margin-top:0">Google no comparte la búsqueda de cada visitante; solo la entrega Search Console. Configúralo una vez siguiendo la guía de Claude (cuenta de servicio de Google Cloud + secreto <code>GSC_SERVICE_ACCOUNT_JSON</code> en GitHub).</p></div>`;
+    return;
+  }
+  if (d.status === 'no_access') {
+    box.innerHTML = `<div class="card setup"><h2>⚠️ Falta dar acceso en Search Console</h2>
+      <p>En Search Console → <b>Configuración → Usuarios y permisos → Agregar usuario</b>, agrega este correo con permiso <b>Restringido</b>:</p>
+      <p><code>${esc(d.email)}</code></p><p class="note">Los datos aparecerán aquí unos minutos después.</p></div>`;
+    return;
+  }
+  if (d.status === 'error') { box.innerHTML = `<div class="card"><div class="err" style="display:block;margin:0">Search Console respondió: ${esc(d.message)}</div></div>`; return; }
+  const t = d.totals;
+  const posCls = (p) => p <= 10 ? 'p1' : p <= 20 ? 'p2' : 'p3';
+  const rows = (list, cols) => list.length ? list.map((r) => '<tr>' + cols.map((c) => `<td${c.cls ? ` class="${c.cls}"` : ''}>${c.f(r)}</td>`).join('') + '</tr>').join('') : `<tr><td colspan="${cols.length}" class="empty">Sin datos en este periodo</td></tr>`;
+  const qCols = [
+    { f: (r) => `<b>${esc(r.query)}</b>`, cls: 'u' }, { f: (r) => fmt(r.clicks) }, { f: (r) => fmt(r.impressions) }, { f: (r) => r.ctr + '%' },
+    { f: (r) => `<span class="pos ${posCls(r.position)}">${r.position}</span>` },
+  ];
+  const short = (u) => { try { return new URL(u).pathname; } catch (e) { return u; } };
+  box.innerHTML = `
+    <div class="kpis" style="margin-bottom:18px">
+      <div class="kpi gold"><div class="l">Clics desde Google</div><div class="v">${fmt(t.clicks)}</div><span class="c flat" style="color:#9fd8c3">personas que hicieron clic</span></div>
+      <div class="kpi"><div class="l">Impresiones</div><div class="v">${fmt(t.impressions)}</div><span class="c flat">veces que apareciste en Google</span></div>
+      <div class="kpi"><div class="l">CTR</div><div class="v">${t.ctr}%</div><span class="c flat">clics ÷ impresiones</span></div>
+      <div class="kpi"><div class="l">Posición media</div><div class="v">${t.position || '—'}</div><span class="c flat">1 = primer resultado</span></div>
+    </div>
+    <div class="card"><h2>Palabras clave <small>ordenadas por clics · ${d.queries.length} búsquedas</small></h2>
+      <input class="gsc-search" id="gscFilter" placeholder="Buscar palabra… (ej: swagbucks)">
+      <div class="tblwrap"><table class="tbl" id="gscQ"><thead><tr><th>Búsqueda en Google</th><th>Clics</th><th>Impresiones</th><th>CTR</th><th>Posición</th></tr></thead><tbody>${rows(d.queries, qCols)}</tbody></table></div></div>
+    <div class="grid2" style="margin-bottom:18px">
+      <div class="card"><h2>Palabra clave → página <small>a qué artículo llevó cada búsqueda</small></h2><div class="tblwrap"><table class="tbl"><thead><tr><th>Búsqueda</th><th>Página</th><th>Clics</th><th>Pos.</th></tr></thead><tbody>${rows(d.queryPages, [
+        { f: (r) => esc(r.query), cls: 'u' }, { f: (r) => esc(short(r.page)), cls: 'u' }, { f: (r) => fmt(r.clicks) }, { f: (r) => `<span class="pos ${posCls(r.position)}">${r.position}</span>` }])}</tbody></table></div></div>
+      <div class="card"><h2>Páginas en Google <small>clics · impresiones · posición</small></h2><div class="tblwrap"><table class="tbl"><thead><tr><th>Página</th><th>Clics</th><th>Impr.</th><th>Pos.</th></tr></thead><tbody>${rows(d.pages, [
+        { f: (r) => esc(short(r.page)), cls: 'u' }, { f: (r) => fmt(r.clicks) }, { f: (r) => fmt(r.impressions) }, { f: (r) => `<span class="pos ${posCls(r.position)}">${r.position}</span>` }])}</tbody></table></div></div>
+    </div>
+    <p class="note">Datos de Google Search Console (${esc(d.site)}). Google los publica con 2–3 días de retraso y oculta búsquedas muy poco frecuentes por privacidad. Actualizado ${ago(d.cachedAt)}${d.warning ? ' · ⚠️ ' + esc(d.warning) : ''}. <a href="#" id="gscRefresh">Actualizar ahora</a></p>`;
+  $('gscFilter').addEventListener('input', (e) => {
+    const q = e.target.value.toLowerCase();
+    const list = d.queries.filter((r) => r.query.toLowerCase().includes(q));
+    $('gscQ').querySelector('tbody').innerHTML = rows(list, qCols);
+  });
+  $('gscRefresh').addEventListener('click', async (e) => { e.preventDefault(); box.style.opacity = .5; await fetch('api.php?' + qs + '&refresh=1'); box.style.opacity = 1; loadGsc(); });
+}
+
 async function load() {
   $('app').classList.add('loading');
   const qs = new URLSearchParams({ range }); if (range === 'custom') { qs.set('from', from); qs.set('to', to); }
@@ -320,6 +379,7 @@ async function load() {
     list('clickPages', d.clickPages, { h: 'Página', a: 'Clics' });
     realtime(d.realtime);
     bots(d.bots, d.kpis); alerts(d.health, d.kpis, d.bots, r);
+    loadGsc();
   } catch (e) {
     $('err').style.display = 'block'; $('err').textContent = 'No se pudieron cargar las estadísticas: ' + e.message;
   }

@@ -37,6 +37,14 @@ jobs:
           ADMIN2_EMAIL: ${{ secrets.ADMIN2_EMAIL }}
           ADMIN2_PASSWORD: ${{ secrets.ADMIN2_PASSWORD }}
         run: php scripts/make-admin-config.php _site/admin/_private/config.php
+      - name: Google Search Console key (from secret)
+        env:
+          GSC_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+        run: |
+          if [ -z "$GSC_JSON" ]; then echo "Search Console not configured, skipping"; exit 0; fi
+          mkdir -p _site/admin/_private
+          printf '%s' "$GSC_JSON" > _site/admin/_private/gsc.json
+          php -r '$j=json_decode(file_get_contents("_site/admin/_private/gsc.json"),true); if(empty($j["client_email"])||empty($j["private_key"])){fwrite(STDERR,"GSC_SERVICE_ACCOUNT_JSON is not a valid service account key\n"); unlink("_site/admin/_private/gsc.json"); exit(0);} echo "Search Console key OK: ".$j["client_email"]."\n";'
       - name: Upload to HostGator (FTP)
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:

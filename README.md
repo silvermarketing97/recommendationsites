@@ -90,3 +90,15 @@ Tras 5 intentos fallidos, el acceso se bloquea 15 minutos.
 1. Registra el sitio en **Google Search Console** y envía `https://recommendationsites.com/sitemap.xml`.
 2. Pega el código de verificación en *Site settings* del panel (`googleSiteVerification`).
 3. Haz lo mismo en **Bing Webmaster Tools** (cubre Bing, Yahoo y DuckDuckGo).
+
+## Palabras clave de Google en tus estadísticas (Search Console)
+
+Una sola vez:
+1. **Search Console** (search.google.com/search-console): agrega y verifica `recommendationsites.com` (propiedad de *Dominio*, verificación por DNS en HostGator → Zone Editor → registro TXT).
+2. **Google Cloud** (console.cloud.google.com): crea un proyecto → *APIs y servicios → Biblioteca* → activa **Google Search Console API**.
+3. *IAM y administración → Cuentas de servicio → Crear cuenta de servicio* (nombre: `rs-stats`, sin roles) → en la cuenta creada: *Claves → Agregar clave → JSON*. Se descarga un archivo `.json`.
+4. En **Search Console → Configuración → Usuarios y permisos → Agregar usuario**: pega el correo de la cuenta de servicio (termina en `iam.gserviceaccount.com`) con permiso **Restringido**.
+5. En **GitHub → Settings → Secrets and variables → Actions → New repository secret**: nombre `GSC_SERVICE_ACCOUNT_JSON`, valor = todo el contenido del archivo `.json`.
+6. **Actions → Build & deploy to HostGator → Run workflow.**
+
+Las palabras clave aparecen en /admin/stats en la sección "Palabras clave de Google". Google entrega los datos con 2–3 días de retraso.
