@@ -23,7 +23,7 @@ The daily writer takes the first unchecked topic. Edit, reorder or add topics fr
 - [x] How to make money selling clothes online → make-money-selling-clothes-online
 - [x] Swagbucks Magic Receipts explained → swagbucks-magic-receipts
 - [x] Paid surveys in Ireland: is it worth it? → paid-surveys-ireland
-- [ ] House cleaning side hustle: how to start
+- [x] House cleaning side hustle: how to start → house-cleaning-side-hustle
 - [ ] Swagbucks app vs website: where you earn more
 - [ ] How much can you really make from online surveys per month?
 - [ ] Swagbucks daily goal and bonus explained
