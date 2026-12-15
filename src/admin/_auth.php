@@ -229,6 +229,7 @@ button{width:100%;margin-top:22px;padding:14px;border:0;border-radius:999px;font
     <button type="submit">Sign in</button>
   <?php endif; ?>
   <p class="foot"><a href="/">← Back to the website</a></p>
+  <p class="foot" style="margin-top:8px">Powered by <a href="https://silvermarketing.com.co/" target="_blank" rel="noopener" style="color:#0b7f56;font-weight:700;text-decoration:none">Silver Marketing</a></p>
 </form>
 </body></html><?php
 }

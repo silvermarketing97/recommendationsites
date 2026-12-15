@@ -320,3 +320,7 @@ h1,h2,h3,h4{font-family:var(--font-head);color:var(--ink);line-height:1.18;lette
 .nav-toggle.is-open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .nav-toggle.is-open span:nth-child(2){opacity:0}
 .nav-toggle.is-open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+.footer__powered{margin-top:10px;font-size:13px;color:#a9c5bb}
+.footer__powered a{display:inline!important;font-size:inherit!important;padding:0!important;color:#fff!important;font-weight:700;text-decoration:none!important;border-bottom:1px solid rgba(255,255,255,.35)}
+.footer__powered a:hover{border-bottom-color:#ffc23d}

@@ -168,6 +168,7 @@ main{max-width:1320px;margin:0 auto;padding:20px}
   </div>
   <p class="note">🔎 <b>Buscadores</b> (Google, Bing…) es bueno: significa que te están indexando. 🤖 <b>IA</b> son rastreadores de ChatGPT, Claude, Perplexity, etc. 🛠️ <b>Herramientas SEO</b> son servicios como Ahrefs o Semrush. ⚙️ <b>Scripts</b> pueden ser escaneos automáticos; si son muchos, avísame.</p>
   <p class="note" style="margin-top:16px">Estadísticas propias guardadas en tu hosting. Sin cookies ni servicios externos. Los visitantes únicos se cuentan por día de forma anónima, así que una persona que vuelve otro día se cuenta de nuevo. Tus visitas como administrador no se cuentan en los navegadores donde inicies sesión. Horario: Colombia.</p>
+  <p class="note" style="text-align:center;margin-top:26px;padding-top:16px;border-top:1px solid var(--line)">Powered by <a href="https://silvermarketing.com.co/" target="_blank" rel="noopener" style="color:var(--green2);font-weight:700;text-decoration:none">Silver Marketing</a></p>
 </main>
 
 <script>
