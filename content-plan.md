@@ -24,7 +24,7 @@ The daily writer takes the first unchecked topic. Edit, reorder or add topics fr
 - [x] Swagbucks Magic Receipts explained → swagbucks-magic-receipts
 - [x] Paid surveys in Ireland: is it worth it? → paid-surveys-ireland
 - [x] House cleaning side hustle: how to start → house-cleaning-side-hustle
-- [ ] Swagbucks app vs website: where you earn more
+- [x] Swagbucks app vs website: where you earn more → swagbucks-app-vs-website
 - [ ] How much can you really make from online surveys per month?
 - [ ] Swagbucks daily goal and bonus explained
 - [ ] Make money with user testing websites
