@@ -28,7 +28,7 @@ The daily writer takes the first unchecked topic. Edit, reorder or add topics fr
 - [x] How much can you really make from online surveys per month? → how-much-can-you-make-from-online-surveys
 - [x] Swagbucks daily goal and bonus explained → swagbucks-daily-goal
 - [x] Make money with user testing websites → user-testing-websites
-- [ ] Swagbucks in Australia: complete guide
+- [x] Swagbucks in Australia: complete guide → swagbucks-australia
 - [ ] Thrift flipping for beginners: buy low, sell high
 - [ ] Swagbucks game and app offers: which are worth it?
 - [ ] How to budget your side hustle income
