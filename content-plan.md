@@ -29,7 +29,7 @@ The daily writer takes the first unchecked topic. Edit, reorder or add topics fr
 - [x] Swagbucks daily goal and bonus explained → swagbucks-daily-goal
 - [x] Make money with user testing websites → user-testing-websites
 - [x] Swagbucks in Australia: complete guide → swagbucks-australia
-- [ ] Thrift flipping for beginners: buy low, sell high
+- [x] Thrift flipping for beginners: buy low, sell high → thrift-flipping-for-beginners
 - [ ] Swagbucks game and app offers: which are worth it?
 - [ ] How to budget your side hustle income
 - [ ] Is Swagbucks safe? Privacy and security explained
