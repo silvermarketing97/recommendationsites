@@ -30,7 +30,7 @@ The daily writer takes the first unchecked topic. Edit, reorder or add topics fr
 - [x] Make money with user testing websites → user-testing-websites
 - [x] Swagbucks in Australia: complete guide → swagbucks-australia
 - [x] Thrift flipping for beginners: buy low, sell high → thrift-flipping-for-beginners
-- [ ] Swagbucks game and app offers: which are worth it?
+- [x] Swagbucks game and app offers: which are worth it? → swagbucks-game-offers
 - [ ] How to budget your side hustle income
 - [ ] Is Swagbucks safe? Privacy and security explained
 - [ ] Online surveys for students: how to earn between classes
