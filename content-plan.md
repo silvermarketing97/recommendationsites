@@ -31,7 +31,7 @@ The daily writer takes the first unchecked topic. Edit, reorder or add topics fr
 - [x] Swagbucks in Australia: complete guide → swagbucks-australia
 - [x] Thrift flipping for beginners: buy low, sell high → thrift-flipping-for-beginners
 - [x] Swagbucks game and app offers: which are worth it? → swagbucks-game-offers
-- [ ] How to budget your side hustle income
+- [x] How to budget your side hustle income → budget-side-hustle-income
 - [ ] Is Swagbucks safe? Privacy and security explained
 - [ ] Online surveys for students: how to earn between classes
 - [ ] Swagbucks vs InboxDollars
