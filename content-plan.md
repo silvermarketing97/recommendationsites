@@ -32,7 +32,7 @@ The daily writer takes the first unchecked topic. Edit, reorder or add topics fr
 - [x] Thrift flipping for beginners: buy low, sell high → thrift-flipping-for-beginners
 - [x] Swagbucks game and app offers: which are worth it? → swagbucks-game-offers
 - [x] How to budget your side hustle income → budget-side-hustle-income
-- [ ] Is Swagbucks safe? Privacy and security explained
+- [x] Is Swagbucks safe? Privacy and security explained → is-swagbucks-safe
 - [ ] Online surveys for students: how to earn between classes
 - [ ] Swagbucks vs InboxDollars
 - [ ] Babysitting side hustle: rates, safety and finding families
