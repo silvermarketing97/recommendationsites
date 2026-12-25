@@ -33,7 +33,7 @@ The daily writer takes the first unchecked topic. Edit, reorder or add topics fr
 - [x] Swagbucks game and app offers: which are worth it? → swagbucks-game-offers
 - [x] How to budget your side hustle income → budget-side-hustle-income
 - [x] Is Swagbucks safe? Privacy and security explained → is-swagbucks-safe
-- [ ] Online surveys for students: how to earn between classes
+- [x] Online surveys for students: how to earn between classes → online-surveys-for-students
 - [ ] Swagbucks vs InboxDollars
 - [ ] Babysitting side hustle: rates, safety and finding families
 - [ ] Swagbucks in Ireland: complete guide
