@@ -35,7 +35,7 @@ The daily writer takes the first unchecked topic. Edit, reorder or add topics fr
 - [x] Is Swagbucks safe? Privacy and security explained → is-swagbucks-safe
 - [x] Online surveys for students: how to earn between classes → online-surveys-for-students
 - [x] Swagbucks vs InboxDollars → swagbucks-vs-inboxdollars
-- [ ] Babysitting side hustle: rates, safety and finding families
+- [x] Babysitting side hustle: rates, safety and finding families → babysitting-side-hustle
 - [ ] Swagbucks in Ireland: complete guide
 - [ ] Virtual assistant jobs for beginners
 - [ ] Swagbucks referral program explained
