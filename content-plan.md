@@ -36,7 +36,7 @@ The daily writer takes the first unchecked topic. Edit, reorder or add topics fr
 - [x] Online surveys for students: how to earn between classes → online-surveys-for-students
 - [x] Swagbucks vs InboxDollars → swagbucks-vs-inboxdollars
 - [x] Babysitting side hustle: rates, safety and finding families → babysitting-side-hustle
-- [ ] Swagbucks in Ireland: complete guide
+- [x] Swagbucks in Ireland: complete guide → swagbucks-ireland
 - [ ] Virtual assistant jobs for beginners
 - [ ] Swagbucks referral program explained
 - [ ] Best times of day to take paid surveys
