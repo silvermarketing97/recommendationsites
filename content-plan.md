@@ -37,7 +37,7 @@ The daily writer takes the first unchecked topic. Edit, reorder or add topics fr
 - [x] Swagbucks vs InboxDollars → swagbucks-vs-inboxdollars
 - [x] Babysitting side hustle: rates, safety and finding families → babysitting-side-hustle
 - [x] Swagbucks in Ireland: complete guide → swagbucks-ireland
-- [ ] Virtual assistant jobs for beginners
+- [x] Virtual assistant jobs for beginners → virtual-assistant-jobs-for-beginners
 - [ ] Swagbucks referral program explained
 - [ ] Best times of day to take paid surveys
 - [ ] Swagbucks for stay-at-home parents
