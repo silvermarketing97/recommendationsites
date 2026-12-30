@@ -38,7 +38,7 @@ The daily writer takes the first unchecked topic. Edit, reorder or add topics fr
 - [x] Babysitting side hustle: rates, safety and finding families → babysitting-side-hustle
 - [x] Swagbucks in Ireland: complete guide → swagbucks-ireland
 - [x] Virtual assistant jobs for beginners → virtual-assistant-jobs-for-beginners
-- [ ] Swagbucks referral program explained
+- [x] Swagbucks referral program explained → swagbucks-referral-program
 - [ ] Best times of day to take paid surveys
 - [ ] Swagbucks for stay-at-home parents
 - [ ] Food delivery side hustle: is it worth it after costs?
