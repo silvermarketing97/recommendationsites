@@ -40,5 +40,5 @@ The daily writer takes the first unchecked topic. Edit, reorder or add topics fr
 - [x] Virtual assistant jobs for beginners → virtual-assistant-jobs-for-beginners
 - [x] Swagbucks referral program explained → swagbucks-referral-program
 - [x] Best times of day to take paid surveys → best-times-of-day-to-take-paid-surveys
-- [ ] Swagbucks for stay-at-home parents
+- [x] Swagbucks for stay-at-home parents → swagbucks-for-stay-at-home-parents
 - [ ] Food delivery side hustle: is it worth it after costs?
