@@ -41,4 +41,4 @@ The daily writer takes the first unchecked topic. Edit, reorder or add topics fr
 - [x] Swagbucks referral program explained → swagbucks-referral-program
 - [x] Best times of day to take paid surveys → best-times-of-day-to-take-paid-surveys
 - [x] Swagbucks for stay-at-home parents → swagbucks-for-stay-at-home-parents
-- [ ] Food delivery side hustle: is it worth it after costs?
+- [x] Food delivery side hustle: is it worth it after costs? → food-delivery-side-hustle
